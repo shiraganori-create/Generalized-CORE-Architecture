@@ -25,6 +25,12 @@ A09はA08の研究内容・図版・観測値・実証範囲を維持し、表�
 
 ## 第二層研究資料
 
+[GCA Reference Models — 第二層・実装参照モデル](https://github.com/shiraganori-create/GCA-Reference-Models)
+
+- [RM01 エンジニアリング企業の複数AI・複数CORE協調 A01（固定コミット）](https://github.com/shiraganori-create/GCA-Reference-Models/tree/c9edc7f9008996c2588402d61a3e34627a917d6d/RM01_Engineering)
+- [第一層との対応表 A01（固定コミット）](https://github.com/shiraganori-create/GCA-Reference-Models/tree/c9edc7f9008996c2588402d61a3e34627a917d6d/Traceability)
+
+
 [With AI by My Side — CANON A02（固定コミット）](https://github.com/shiraganori-create/With-AI-by-my-side/tree/a0614ab1dd063920d20b22996a988779f3ba7ee1)
 
 詳細は付録C。英語版は別途整備します。
